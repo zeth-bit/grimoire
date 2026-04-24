@@ -1,0 +1,950 @@
+[
+    {
+      "nome": "Assorbi magie",
+      "sfera": "Arcana",
+      "memorizzazione": 5,
+      "reagenti": ["2 Mandragola", "1 Ginseng"],
+      "studia": "Crea una barriera che assorbe parte dell'energia degli incantesimi dannosi subiti, diminuendo la loro efficacia ed energizzando l'incantatore. Non ha una durata, ma dopo aver assorbito una certa quantità di incantesimi si dissiperà. Interferisce con l'incantesimo di Conversione del Danno, quindi non è possibile utilizzarli contemporaneamente."
+    },
+    {
+      "nome": "Aura antimagia",
+      "sfera": "Arcana",
+      "memorizzazione": 12,
+      "reagenti": ["3 Mandragola", "1 Aglio"],
+      "studia": "Il mago crea intorno a sé un'aura capace di dissolvere magie ed evocazioni nemiche entro 10 passi. Tra queste sono incluse anche evocazioni clericali. È come se venisse eseguito a ripetizione “Disperdere il Magico” e “Controevocazione”. È possibile utilizzarla anche se si è invisibili."
+    },
+    {
+      "nome": "Bolla temporale",
+      "sfera": "Arcana",
+      "memorizzazione": 9,
+      "reagenti": ["2 Mandragola", "2 Belladonna"],
+      "studia": "Crea un'anomalia temporale nei pressi di una posizione, velocizzando gli attacchi e neutralizzando tutti gli indebolimenti dei propri alleati che si trovano entro 4 passi da essa. È efficace sia sulle persone, sia su creature evocate e bestie da combattimento ravvicinato. "
+    },
+    {
+      "nome": "Canalizzare",
+      "sfera": "Arcana",
+      "memorizzazione": 5,
+      "reagenti": ["1 Muschio rosso", "1 Perla nera"],
+      "studia": "Aumenta notevolmente le capacità di recupero delle energie magiche, ma rende molto più vulnerabili."
+    },
+    {
+      "nome": "Chiavistello magico",
+      "sfera": "Arcana",
+      "memorizzazione": 4,
+      "reagenti": ["1 Ragnatela"],
+      "studia": "Chiude a chiave un baule, anche se non si ha fisicamente la chiave."
+    },
+    {
+      "nome": "Controevocazione",
+      "sfera": "Arcana",
+      "memorizzazione": 5,
+      "reagenti": ["1 Mandragola", "1 Aglio"],
+      "studia": "Tenta di disperdere una evocazione."
+    },
+    {
+      "nome": "Copia libro",
+      "sfera": "Arcana",
+      "memorizzazione": 1,
+      "reagenti": ["1 Piuma"],
+      "studia": "Effettua la copia di un libro. È necessario che il libro su cui si intende copiare sia totalmente bianco. Se esso ha meno pagine del libro che si sta copiando, verrà creata una copia parziale."
+    },
+    {
+      "nome": "Dardo incantato",
+      "sfera": "Arcana",
+      "memorizzazione": 2,
+      "reagenti": [""],
+      "studia": "Scaglia un danno di pura energia arcana che infligge danni molto lievi. Non richiede nessun reagente per essere formulato. Utile da scagliare contro alleati paralizzati, in modo da evitare un attacco nemico combinato su di loro."
+    },
+    {
+      "nome": "Disperdere il magico",
+      "sfera": "Arcana",
+      "memorizzazione": 7,
+      "reagenti": ["1 Mandragola", "1 Aglio"],
+      "studia": "Tenta di annullare tutti gli incantesimi attivi su un bersaglio."
+    },
+    {
+      "nome": "Dissoluzione arcana",
+      "sfera": "Arcana",
+      "memorizzazione": 7,
+      "reagenti": ["1 Mandragola", "1 Aglio"],
+      "studia": "Tenta di disperdere oggetti creati con la magia in un'area attorno al punto bersaglio dell'incantatore. Oltre ai muri, vengono dispersi anche altri incantesimi su campo come Bolla temporale o Tentacoli oscuri."
+    },
+    {
+      "nome": "Grimaldello magico",
+      "sfera": "Arcana",
+      "memorizzazione": 5,
+      "reagenti": ["1 Aglio"],
+      "studia": "Apre i bauli (stessi bauli che chiude Chiavistello Magico) chiusi a chiave. Può aprire i bauli nei dungeon fino ad un massimo di 3 lucchetti o, ancora, i bauli di risorse, ma solo con un catalizzatore incantato al Magico 3. Non può aprire i bauli trovati dalle mappe del tesoro."
+    },
+    {
+      "nome": "Invisibilità",
+      "sfera": "Arcana",
+      "memorizzazione": 7,
+      "reagenti": ["1 Mandragola", "1 Perla nera"],
+      "studia": "Rende invisibili. Ha una durata piuttosto breve e richiede una concentrazione costante: mantenerlo attivo mentre si cammina richiede un dispendio di energie magiche e molte azioni anche semplici non permettono di mantenere l'effetto. Il semplice urtare qualcuno è sufficiente a distrarre abbastanza dall'interromperlo. Nella sua limitatezza, è uno strumento dalla grande utilità: può essere usato per vedere cosa si nasconde in una caverna senza attirare troppa attenzione o per svanire se ne è stata già attirata troppa."
+    },
+    {
+      "nome": "Luci danzanti",
+      "sfera": "Arcana",
+      "memorizzazione": 2,
+      "reagenti": ["2 Belladonna"],
+      "studia": "Si crea una luce flebile in una determinata posizione per illuminarla. Essa permane e può essere ripetuta per indicare, ad esempio, il percorso da seguire."
+    },
+    {
+      "nome": "Magnificazione",
+      "sfera": "Arcana",
+      "memorizzazione": 7,
+      "reagenti": ["1 Muschio rosso", "1 Ragnatela"],
+      "studia": "Aumenta l'efficacia degli incantesimi di attacco, ma rende più vulnerabili."
+    },
+    {
+      "nome": "Marchio runico",
+      "sfera": "Arcana",
+      "memorizzazione": 6,
+      "reagenti": ["1 Mandragola", "1 Ragnatela"],
+      "studia": "Permette di marchiare una runa da utilizzare per aprire un portale. Sulla runa vengono segnate le coordinate spaziali della posizione che ha in quel momento il mago."
+    },
+    {
+      "nome": "Muro di forza",
+      "sfera": "Arcana",
+      "memorizzazione": 8,
+      "reagenti": ["3 Mandragola"],
+      "studia": "Genera una barriera di forza lunga 5 passi in linea retta. Il muro è impenetrabile a qualsiasi entità corporea, ma non ostacola il passaggio degli incantesimi."
+    },
+    {
+      "nome": "Muro paralizzante",
+      "sfera": "Arcana",
+      "memorizzazione": 7,
+      "reagenti": ["1 Mandragola", "1 Ragnatela"],
+      "studia": "Evoca un muro paralizzante lungo 5 passi. Qualsiasi creatura che tenti di attraversarlo viene immediatamente paralizzata per alcuni secondi. Una volta terminato l'effetto, se la creatura non si allontana tempestivamente, verrà nuovamente paralizzata. L'incantesimo funziona in modo analogo a Paralisi, ma si manifesta come una linea retta sul campo. Se una creatura paralizzata viene colpita, l'effetto si interrompe e può tornare a muoversi."
+    },
+    {
+      "nome": "Paralisi",
+      "sfera": "Arcana",
+      "memorizzazione": 7,
+      "reagenti": ["1 Mandragola", "1 Ragnatela"],
+      "studia": "Blocca tutti i movimenti della vittima. La durata della paralisi viene ridotta dalla resistenza al magico della vittima."
+    },
+    {
+      "nome": "Parete prismatica",
+      "sfera": "Arcana",
+      "memorizzazione": 10,
+      "reagenti": ["1 Cristallo", "1 Perla nera", "1 Muschio rosso", "1 Ragnatela"],
+      "studia": "Evoca una barriera multicolore composta di magia solida. Qualsiasi creatura che tenti di attraversarla subisce danni elementali e viene avvelenata."
+    },
+    {
+      "nome": "Portale",
+      "sfera": "Arcana",
+      "memorizzazione": 10,
+      "reagenti": ["1 Cristallo del potere"],
+      "studia": "Permette di aprire un portale, utilizzando una runa precedentemente marchiata. È un incantesimo naturalmente instabile e comporta dei rischi, a prescindere dall'abilità dell'incantatore che apre il portale: - È possibile che la runa si distrugga per un sovraccarico energetico, facendo fallire l'apertura del portale. - Chiunque varchi il portale ha la possibilità di non essere trasportato nel luogo designato. - C'è una possibilità che il portale richiami una potente creatura da una dimensione esterna o perfino un Signore dell’Abisso. In questo caso il portale può diventare rosso o, peggio ancora, nero. Per ridurre al minimo le possibilità di perdersi è consigliabile che l'incantatore abbia almeno 6 cristalli del potere, 3 rune per l'andata e 3 rune per il ritorno. È inoltre consigliabile che chiunque varchi il portale lo faccia da invisibile, avendo cura di non farsi notare, o che sia pronto a muoversi rapidamente per evitare attacchi a sorpresa."
+    },
+    {
+      "nome": "Prisma",
+      "sfera": "Arcana",
+      "memorizzazione": 12,
+      "reagenti": ["1 Cristallo", "1 Perla nera", "1 Muschio rosso", "1 Mandragola"],
+      "studia": "Evoca una barriera quadrata multicolore attorno al mago, esattamente come la parete prismatica, in grado di danneggiare nel tempo ed avvelenare i nemici che la oltrepassano. "
+    },
+    {
+      "nome": "Protezione dal magico",
+      "sfera": "Arcana",
+      "memorizzazione": 5,
+      "reagenti": ["1 Ginseng", "2 Mandragola"],
+      "studia": "Aumenta la resistenza agli incantesimi del bersaglio. È limitatamente efficace contro gli incantesimi di tutte le sfere e particolarmente efficace contro incantesimi della sfera arcana, come ad esempio Paralisi. Non è utile contro danni elementali non magici, come i soffi dei draghi o il veleno."
+    },
+    {
+      "nome": "Rimuovi trappole",
+      "sfera": "Arcana",
+      "memorizzazione": 3,
+      "reagenti": ["1 Mandragola", "1 Aglio"],
+      "studia": "Tenta di rimuovere una trappola di tipo magico su porte, scrigni o altro. In pratica funziona solo sugli scrigni nei dungeon."
+    },
+    {
+      "nome": "Rivelazione magica",
+      "sfera": "Arcana",
+      "memorizzazione": 2,
+      "reagenti": ["1 Mandragola", "1 Aglio"],
+      "studia": "Tenta di rivelare la presenza di persone nascoste mediante la magia."
+    },
+    {
+      "nome": "Sacche profonde",
+      "sfera": "Arcana",
+      "memorizzazione": 3,
+      "reagenti": ["1 Piuma", "1 Rametto"],
+      "studia": "Alleggerisce le sacche della persona su cui viene utilizzato. Si consiglia di esercitare cautela e non caricarsi troppo, perché se dovesse terminare nel momento sbagliato ci si potrebbe trovare in condizione di non riuscire a muoversi sotto il peso di quello che ci si è incautamente infilati in tasca. Risulta molto utile anche per contrastare gli effetti di maledizioni che rendono più deboli. [Aumenta di 100 il peso trasportabile, che viene visualizzato in status.]"
+    },
+    {
+      "nome": "Scudo magico",
+      "sfera": "Arcana",
+      "memorizzazione": 3,
+      "reagenti": ["1 Belladonna", "1 Mandragola"],
+      "studia": "Crea una barriera che assorbe parte degli impatti di origine non magica. Non ha una durata massima, ma si disgrega dopo 10 colpi subiti."
+    },
+    {
+      "nome": "Sostituzione magica",
+      "sfera": "Arcana",
+      "memorizzazione": 3,
+      "reagenti": ["1 Mandragola", "1 Aglio"],
+      "studia": "Il mago si scambia di posto con un bersaglio consenziente."
+    },
+    {
+      "nome": "Teletrasporto",
+      "sfera": "Arcana",
+      "memorizzazione": 3,
+      "reagenti": ["1 Belladonna"],
+      "studia": "Permette di teletrasportarsi a breve distanza. Inutile rimarcare quanto mettere distanza tra un incantatore e un assalitore possa salvargli la vita. Nonostante la sua grande utilità, è un incantesimo piuttosto semplice che con un minimo di pratica è possibile utilizzare anche mentre ci si muove. La distanza massima è di 15 passi nel raggio visivo dell’utilizzatore."
+    },
+    {
+      "nome": "Trappola magica",
+      "sfera": "Arcana",
+      "memorizzazione": 4,
+      "reagenti": ["1 Mandragola", "1 Polvere sulfurea"],
+      "studia": "Incanta un contenitore che all’apertura rilascia una violenta esplosione. Al momento, però, non ha effetto."
+    },
+    {
+      "nome": "Varco per Falil Garil",
+      "sfera": "Arcana",
+      "memorizzazione": 1,
+      "reagenti": ["1 Muschio rosso", "1 Perla nera"],
+      "studia": "Apre un varco nello spazio e nel tempo per la città incantata di Falil-Garil. Funziona solo nelle zone in cui gli Osservatori hanno creato un collegamento, che in genere corrisponde alle aree cittadine, in luoghi in cui si è sotto la protezione delle guardie. Recitando nuovamente l'incantesimo all'interno della Fortezza, si torna esattamente nel punto in cui ci si trovava prima."
+    },
+    {
+      "nome": "Armatura reattiva",
+      "sfera": "Ordine",
+      "memorizzazione": 7,
+      "reagenti": ["1 Perla nera", "1 Mandragola"],
+      "studia": "Crea una barriera magica intorno a sé che riduce la potenza degli attacchi fisici e danneggia gli attaccanti. Non può essere utilizzata contemporaneamente con Scudo Magico."
+    },
+    {
+      "nome": "Miglioramento",
+      "sfera": "Ordine",
+      "memorizzazione": 5,
+      "reagenti": ["3 Perla"],
+      "studia": "Aumenta le capacità fisiche e mentali del bersaglio, in misura minore di quanto facciano gli incantesimi più specializzati delle sfere Natura e Mente. I suoi effetti non si cumulano con quelli degli incantesimi specializzati. (Ad esempio, non si riesce a sommare gli effetti di Saggezza + Miglioramento)"
+    },
+    {
+      "nome": "Conversione del danno",
+      "sfera": "Ordine",
+      "memorizzazione": 8,
+      "reagenti": ["1 Belladonna", "1 Mandragola"],
+      "studia": "Crea una barriera magica che attutisce ogni danno ricevuto sul mana del mago. Viene alimentato dalle energie magiche e ogni volta che si subisce un attacco ne consuma una parte. Non ha una durata massima, ma si disperde nel momento in cui le energie del mago sono esaurite. Non può essere utilizzata contemporaneamente ad Assorbi magie."
+    },
+    {
+      "nome": "Evoca famiglio della luce",
+      "sfera": "Ordine",
+      "memorizzazione": 4,
+      "reagenti": ["1 Mandragola", "1 Perla"],
+      "studia": "Evoca un famiglio fluttuante di pura luce, in grado di benedire il mago e attaccare i nemici che proveranno a colpire il suo proprietario. Utilizza incantesimi della Sfera del Fuoco e dell''Ordine."
+    },
+    {
+      "nome": "Grande Controevocazione",
+      "sfera": "Ordine",
+      "memorizzazione": 8,
+      "reagenti": ["4 Perla", "2 Mandragola"],
+      "studia": "Si tratta di una controevocazione ad area. Tenta di disperdere tutte le creature evocate presenti nella zona bersaglio, inoltre danneggia pesantemente demoni, elementali e non-morti. "
+    },
+    {
+      "nome": "Protezione dal male",
+      "sfera": "Ordine",
+      "memorizzazione": 2,
+      "reagenti": ["1 Perla", "1 Ginseng"],
+      "studia": "Aumenta la resistenza del bersaglio ai danni di origine malefica."
+    },
+    {
+      "nome": "Sigillo del legame",
+      "sfera": "Ordine",
+      "memorizzazione": 4,
+      "reagenti": ["2 Mandragola"],
+      "studia": "Il sigillo previene la dispersione di una creatura evocata, ma si infrange nel momento in cui uno o più tentativi di dispersione vanno a segno. Ha una durata limitata. Non può essere eseguito su evocazioni alleate."
+    },
+    {
+      "nome": "Sigillo della vita",
+      "sfera": "Ordine",
+      "memorizzazione": 6,
+      "reagenti": ["2 Mandragola"],
+      "studia": "Permette all'incantatore di ricostituire l'integrità delle proprie evocazioni, in modo da guarirle. Non può essere eseguito su evocazioni alleate."
+    },
+    {
+      "nome": "Spirito guardiano",
+      "sfera": "Ordine",
+      "memorizzazione": 12,
+      "reagenti": ["5 Perla", "2 Occhio di drago"],
+      "studia": "Evoca lo Spirito Guardiano, un'evocazione che consente di fornire una solida prima linea al mago. Esso non recita incantesimi, ma colpisce corpo a corpo e tenta di parare i colpi avversari grazie alla sua grande resistenza."
+    },
+    {
+      "nome": "Strali di luce",
+      "sfera": "Ordine",
+      "memorizzazione": 7,
+      "reagenti": ["1 Perla", "1 Cristallo"],
+      "studia": "Scaglia quattro dardi che infliggono lievi danni contro il bersaglio. Gli attacchi multipli hanno un'utilità intrinseca in diversi contesti: - Se si è vittima di un incantesimo di Giuramento del Sangue, verrà condiviso solo il danno inferto dal primo colpo. - Se un avversario è protetto da un incantesimo di Immagini Illusorie, è possibile disperdere più immagini con un solo incantesimo. - Se l'avversario è un incantatore, i colpi multipli possono essere sfruttati per distrarlo mentre tenta di pronunciare incantesimi. Sembra beneficiare particolarmente dell'effetto di bastoni incantati che potenziano la Sfera dell’Ordine o della focalizzazione su un'unica sfera da parte del mago, in quanto, oltre all'intensità dei singoli strali, aumenta anche il loro numero."
+    },
+    {
+      "nome": "Animare le ombre",
+      "sfera": "Entropia",
+      "memorizzazione": 6,
+      "reagenti": ["3 Ala di pipistrello", "1 Roccia meteorica"],
+      "studia": "Dà vita alle ombre che lo circondano, usandole per difendersi ed attaccare. Ne evoca 4 alla volta, e può controllarne un massimo di 10. Le ombra sono sovrapponibili tra loro e semi-intangibili."
+    },
+    {
+      "nome": "Animare le ossa",
+      "sfera": "Entropia",
+      "memorizzazione": 2,
+      "reagenti": ["4 Osso"],
+      "studia": "Dà vita ad uno scheletro che obbedirà al volere del mago."
+    },
+    {
+      "nome": "Breccia magica",
+      "sfera": "Entropia",
+      "memorizzazione": 7,
+      "reagenti": ["1 Sangue rappreso", "1 Ala di pipistrello"],
+      "studia": "Rende il bersaglio più vulnerabile agli attacchi magici. È particolarmente efficace su avversari molto resistenti agli effetti degli incantesimi."
+    },
+    {
+      "nome": "Debolezza",
+      "sfera": "Entropia",
+      "memorizzazione": 2,
+      "reagenti": ["1 Osso"],
+      "studia": "Rende il bersaglio fiacco e stanco, privandolo delle forze."
+    },
+    {
+      "nome": "Demonismo",
+      "sfera": "Entropia",
+      "memorizzazione": 7,
+      "reagenti": ["2 Perla nera", "2 Muschio rosso"],
+      "studia": "Il grimorio afferma che il mago stringe un patto con un demone, ottenendo sollievo dalla fatica e guarigione dalle ferite attraverso il dolore inflitto ai suoi nemici tramite la magia, tuttavia, l’utilizzatore diventa più vulnerabile. A un’analisi più razionale, però, l’idea di un “patto demoniaco” risulta poco credibile: un'entità infernale difficilmente accetterebbe un accordo a tempo limitato (15 minuti) senza ricevere nulla in cambio. È più plausibile interpretare l’effetto come una mimetica demoniaca, in cui il mago assimila temporaneamente caratteristiche tipiche dei demoni: la capacità di trarre vigore fisico e lucidità mentale dalle sofferenze altrui, al prezzo di una marcata vulnerabilità ai danni di natura sacra."
+    },
+    {
+      "nome": "Dolore",
+      "sfera": "Entropia",
+      "memorizzazione": 4,
+      "reagenti": ["2 Sangue rappreso"],
+      "studia": "Rende il bersaglio più vulnerabile ad ogni forma di danno, sia fisico che magico."
+    },
+    {
+      "nome": "Evoca demone",
+      "sfera": "Entropia",
+      "memorizzazione": 12,
+      "reagenti": ["5 Ala di pipistrello", "2 Sangue demoniaco"],
+      "studia": "Evoca un demone maggiore dal piano demoniaco, ma non sempre i demoni sono disposti ad assoggettarsi al mago. Esistono quattro archetipi principali di entità demoniache evocabili tramite questo incantesimo, suddivise a loro volta in due varianti fondamentali: combattenti e incantatori. [...]"
+    },
+    {
+      "nome": "Evoca demone minore",
+      "sfera": "Entropia",
+      "memorizzazione": 4,
+      "reagenti": ["3 Osso", "3 Sangue rappreso"],
+      "studia": "Evoca un demone minore. È possibile mantenere attivi fino a un massimo di quattro demoni minori contemporaneamente. Queste creature sono capaci di lanciare incantesimi offensivi, ma presentano una fragilità marcata che ne limita significativamente l’efficacia in combattimento prolungato. Relativamente utili a lanciare solo qualche incantesimo di livello medio-basso in più."
+    },
+    {
+      "nome": "Evoca elementale delle tenebre",
+      "sfera": "Entropia",
+      "memorizzazione": 10,
+      "reagenti": ["5 Roccia meteorica", "1 Occhio di drago"],
+      "studia": "Evoca un elementale della sfera entropica."
+    },
+    {
+      "nome": "Evoca famiglio delle tenebre",
+      "sfera": "Entropia",
+      "memorizzazione": 4,
+      "reagenti": ["1 Mandragola", "1 Occhio di drago"],
+      "studia": "Evoca un famiglio delle tenebre che risucchia la vita dai nemici per restituire al mago energia magica."
+    },
+    {
+      "nome": "Giuramento del Sangue",
+      "sfera": "Entropia",
+      "memorizzazione": 4,
+      "reagenti": ["2 Sangue rappreso"],
+      "studia": "Crea un legame tra il mago e il bersaglio. Il prossimo danno che il mago subirà, infliggerà un danno maggiore, che sarà condiviso in egual modo con chi lo ha sferrato. "
+    },
+    {
+      "nome": "Goffaggine",
+      "sfera": "Entropia",
+      "memorizzazione": 2,
+      "reagenti": ["1 Ala di pipistrello"],
+      "studia": "Rende goffa e lenta la vittima."
+    },
+    {
+      "nome": "Maledizione",
+      "sfera": "Entropia",
+      "memorizzazione": 6,
+      "reagenti": ["1 Sangue rappreso", "1 Osso"],
+      "studia": "Fiacca le capacità fisiche e mentali della vittima."
+    },
+    {
+      "nome": "Oscurità",
+      "sfera": "Entropia",
+      "memorizzazione": 6,
+      "reagenti": ["1 Belladonna", "1 Ala di pipistrello"],
+      "studia": "Acceca il bersaglio, rendendogli più difficile combattere. Il suo effetto permette agli attaccanti sia di colpire più facilmente il bersaglio, sia di evitare più facilmente i suoi attacchi."
+    },
+    {
+      "nome": "Protezione dal bene",
+      "sfera": "Entropia",
+      "memorizzazione": 2,
+      "reagenti": ["1 Ala di pipistrello", "1 Ginseng"],
+      "studia": "Aumenta la resistenza del bersaglio ai danni di origine sacra."
+    },
+    {
+      "nome": "Riflusso del mana",
+      "sfera": "Entropia",
+      "memorizzazione": 4,
+      "reagenti": ["1 Sangue rappreso", "1 Mandragola", "1 Ala di pipistrello"],
+      "studia": "Il bersaglio colpito da questo incantesimo consuma più mana quando recita incantesimi."
+    },
+    {
+      "nome": "Risucchia mana",
+      "sfera": "Entropia",
+      "memorizzazione": 9,
+      "reagenti": ["1 Sangue rappreso", "1 Mandragola"],
+      "studia": "Il mago è in grado di trasferire una parte del mana della vittima a se stesso. Tuttavia, è fondamentale valutare con attenzione il bersaglio, poiché un utilizzo improprio può tradursi in uno spreco di risorse senza alcun beneficio concreto."
+    },
+    {
+      "nome": "Risucchia vita",
+      "sfera": "Entropia",
+      "memorizzazione": 7,
+      "reagenti": ["2 Sangue rappreso", "1 Ginseng"],
+      "studia": "Estirpa le forze vitali della vittima e le usa per curare sé stesso."
+    },
+    {
+      "nome": "Spirito della morte",
+      "sfera": "Entropia",
+      "memorizzazione": 8,
+      "reagenti": ["1 Sangue rappreso", "1 Osso"],
+      "studia": "Evoca un’ombra mortifera che perseguita il bersaglio finché non lo colpisce, quindi svanisce."
+    },
+    {
+      "nome": "Tentacoli oscuri",
+      "sfera": "Entropia",
+      "memorizzazione": 9,
+      "reagenti": ["2 Mandragola", "2 Perla nera"],
+      "studia": "Evoca tentacoli in un’area bersaglio che stritolano costantemente gli avversari. Questi tentacoli obbediscono alla volontà dell’incantatore e non attaccano i suoi alleati. L’incantesimo risulta particolarmente efficace contro gruppi di incantatori nemici, poiché il loro assalto continuo impedisce di concentrarsi adeguatamente per la formulazione degli incantesimi."
+    },
+    {
+      "nome": "Analisi mentale",
+      "sfera": "Mente",
+      "memorizzazione": 4,
+      "reagenti": ["1 Muschio rosso", "1 Perla nera"],
+      "studia": "Trova le debolezze e le resistenze elementali specifiche del bersaglio."
+    },
+    {
+      "nome": "Attacco psionico",
+      "sfera": "Mente",
+      "memorizzazione": 5,
+      "reagenti": ["2 Muschio rosso"],
+      "studia": "Il mago attacca direttamente la mente della vittima con la sua forza mentale."
+    },
+    {
+      "nome": "Comando",
+      "sfera": "Mente",
+      "memorizzazione": 8,
+      "reagenti": ["2 Muschio rosso"],
+      "studia": "Induce una creatura bersaglio a rivolgere i suoi attacchi verso un altro bersaglio designato dal mago. Per funzionare è necessario che la forza mentale dell'incantatore sia tale da imporsi su quella del bersaglio dell'incantesimo. Per facilitarsi in tal senso, è possibile utilizzare incantesimi come Saggezza e Debolezza Arcana, o beneficiare di benedizioni e canti di battaglia che aumentino le proprie capacità mentali. Danneggiare la creatura incantata rischia di interrompere l'effetto dell'incantesimo. Se la creatura incantata e il suo bersaglio si allontanano anche di pochi passi, l'incantesimo termina."
+    },
+    {
+      "nome": "Confusione",
+      "sfera": "Mente",
+      "memorizzazione": 6,
+      "reagenti": ["2 Muschio rosso"],
+      "studia": "Confonde il bersaglio, rendendogli più difficile combattere. Il suo effetto permette agli attaccanti sia di colpire più facilmente il bersaglio, sia di evitare più facilmente i suoi attacchi."
+    },
+    {
+      "nome": "Debolezza arcana",
+      "sfera": "Mente",
+      "memorizzazione": 2,
+      "reagenti": ["1 Muschio rosso"],
+      "studia": "Riduce le capacità magiche della vittima."
+    },
+    {
+      "nome": "Destriero illusorio",
+      "sfera": "Mente",
+      "memorizzazione": 4,
+      "reagenti": ["1 Mandragola", "1 Muschio rosso"],
+      "studia": "Evoca un destriero illusorio cavalcabile. Perde rapidamente le sue energie e qualsiasi colpo che subisce lo disperde. Nonostante questo, risulta molto utile nel caso ci si trovi con una cavalcatura stremata e una lunga distanza ancora da percorrere."
+    },
+    {
+      "nome": "Evoca bestia illusoria",
+      "sfera": "Mente",
+      "memorizzazione": 12,
+      "reagenti": ["3 Mandragola", "3 Muschio rosso", "1 Occhio di drago"],
+      "studia": "Evoca una bestia di pura illusione, resistente contro i danni fisici ma debole contro quelli magici."
+    },
+    {
+      "nome": "Immagini illusorie",
+      "sfera": "Mente",
+      "memorizzazione": 7,
+      "reagenti": ["1 Mandragola", "1 Muschio rosso"],
+      "studia": "Crea delle repliche illusorie della propria immagine. Quando il mago subisce danno può scambiarsi di posto con una delle copie."
+    },
+    {
+      "nome": "Metamorfosi illusoria",
+      "sfera": "Mente",
+      "memorizzazione": 7,
+      "reagenti": ["1 Muschio rosso", "1 Ragnatela"],
+      "studia": "Crea un'illusione intorno a sé che dà al mago le sembianze di una creatura tra: aquila, lupo, toro, pecora, tricheco, cerbiatto, orso grizzly, orso polare, cane, cavallo, ostard del deserto, pantera, gelatina, orco, uomo lucertola, gargoyle, ogre, troll, ettin, albero demoniaco, ragno gigante, ophidiano, demone, drago."
+    },
+    {
+      "nome": "Muro illusorio",
+      "sfera": "Mente",
+      "memorizzazione": 7,
+      "reagenti": ["3 Muschio rosso"],
+      "studia": "Crea un muro di pura illusione lungo 5 passi in linea retta. Per poterlo attraversare bisogna avere una grande forza mentale."
+    },
+    {
+      "nome": "Protezione mentale",
+      "sfera": "Mente",
+      "memorizzazione": 2,
+      "reagenti": ["1 Ginseng", "1 Muschio rosso"],
+      "studia": "Crea una barriera sottile intorno al bersaglio, in grado di attutire danni di origine psionica."
+    },
+    {
+      "nome": "Saggezza",
+      "sfera": "Mente",
+      "memorizzazione": 3,
+      "reagenti": ["1 Muschio rosso"],
+      "studia": "Aumenta le capacità mentali del bersaglio."
+    },
+    {
+      "nome": "Sfera di invisibilità",
+      "sfera": "Mente",
+      "memorizzazione": 10,
+      "reagenti": ["2 Mandragola", "2 Perla nera"],
+      "studia": "Crea attorno a sé una sfera illusoria entro la quale tutti i suoi alleati diverranno invisibili dall'esterno."
+    },
+    {
+      "nome": "Telecinesi",
+      "sfera": "Mente",
+      "memorizzazione": 3,
+      "reagenti": ["1 Belladonna"],
+      "studia": "Il mago può spostare oggetti e aprire porte a distanza [max 10 passi]."
+    },
+    {
+      "nome": "Travestimento",
+      "sfera": "Mente",
+      "memorizzazione": 7,
+      "reagenti": ["1 Muschio rosso", "1 Ragnatela"],
+      "studia": "Crea un'illusione intorno a sé che gli dà le sembianze di un'altra persona. L'incantesimo ha una durata limitata."
+    },
+    {
+      "nome": "Volontà di ferro",
+      "sfera": "Mente",
+      "memorizzazione": 6,
+      "reagenti": ["1 Muschio rosso", "1 Aglio"],
+      "studia": "Il mago aumenta la forza di volontà del bersaglio, che perderà meno facilmente la concentrazione se colpito. Risentirà tuttavia maggiormente dei colpi subìti."
+    },
+    {
+      "nome": "Agilità",
+      "sfera": "Natura",
+      "memorizzazione": 3,
+      "reagenti": ["1 Piuma", "1 Rametto"],
+      "studia": "Aumenta l'agilità del bersaglio."
+    },
+    {
+      "nome": "Creare cibo",
+      "sfera": "Natura",
+      "memorizzazione": 2,
+      "reagenti": ["1 Rametto", "2 Aglio"],
+      "studia": "Il mago crea del cibo di origine vegetale."
+    },
+    {
+      "nome": "Cura animale",
+      "sfera": "Natura",
+      "memorizzazione": 6,
+      "reagenti": ["2 Ginseng"],
+      "studia": "Guarisce le ferite di un animale fedele all'incantatore. L'incantesimo è di efficacia piuttosto limitata. Non può essere usato su animali selvatici o altrui."
+    },
+    {
+      "nome": "Evoca animali",
+      "sfera": "Natura",
+      "memorizzazione": 5,
+      "reagenti": ["3 Mandragola", "5 Rametto"],
+      "studia": "Evoca un animale tra cui: aquila, lupo grigio, vacca, pecora, tricheco, daino, orso grizzly, orso polare, cavallo, ostard dei deserti, cinghiale e pantera, effettivamente potenti come le loro controparti reali. Hanno tuttavia una permanenza limitata."
+    },
+    {
+      "nome": "Evoca elementale del veleno",
+      "sfera": "Natura",
+      "memorizzazione": 10,
+      "reagenti": ["10 Belladonna", "1 Occhio di drago"],
+      "studia": "Evoca un elementale del veleno. È in grado di avvelenare al tocco ma risulta piuttosto fragile rispetto a tutti gli altri elementali di media potenza."
+    },
+    {
+      "nome": "Evoca famiglio animale",
+      "sfera": "Natura",
+      "memorizzazione": 4,
+      "reagenti": ["1 Mandragola", "3 Rametto"],
+      "studia": "Evoca un lupo in grado di fiutare le tracce. [Amplifica le abilità di tracking e detecting come se fosse un lupo/cane addestrato con la skill adeguata.] Non ha nessuna caratteristica utile al combattimento."
+    },
+    {
+      "nome": "Evoca famiglio fatato",
+      "sfera": "Natura",
+      "memorizzazione": 5,
+      "reagenti": ["1 Mandragola", "3 Piuma"],
+      "studia": "Finché non viene distrutto o se distante una schermata dall’utilizzatore."
+    },
+    {
+      "nome": "Freccia acida",
+      "sfera": "Natura",
+      "memorizzazione": 3,
+      "reagenti": ["2 Acqua fresca"],
+      "studia": "Crea una freccia velenosa che scaglia verso un bersaglio. Infligge danni moderati da veleno."
+    },
+    {
+      "nome": "Muro di veleno",
+      "sfera": "Natura",
+      "memorizzazione": 7,
+      "reagenti": ["1 Belladonna", "1 Ragnatela"],
+      "studia": "Crea un muro composto da vapori venefici. Chiunque lo attraversi viene avvelenato."
+    },
+    {
+      "nome": "Protezione dal veleno",
+      "sfera": "Natura",
+      "memorizzazione": 2,
+      "reagenti": ["1 Ginseng", "1 Belladonna"],
+      "studia": "Aumenta la resistenza del bersaglio ai danni da veleno, sia magici che non."
+    },
+    {
+      "nome": "Rigenerazione",
+      "sfera": "Natura",
+      "memorizzazione": 3,
+      "reagenti": ["1 Rametto", "1 Muschio rosso"],
+      "studia": "Per un breve periodo, il mago recupera vita rapidamente."
+    },
+    {
+      "nome": "Spore vampiriche",
+      "sfera": "Natura",
+      "memorizzazione": 6,
+      "reagenti": ["2 Belladonna"],
+      "studia": "Inietta spore nel bersaglio, infliggendo danni consistenti e rigenerando contemporaneamente la salute del mago."
+    },
+    {
+      "nome": "Veleno",
+      "sfera": "Natura",
+      "memorizzazione": 6,
+      "reagenti": ["1 Belladonna", "1 Ragnatela"],
+      "studia": "Avvelena il bersaglio. Oltre al mero danno che infligge, i periodici spasmi indotti dal veleno rendono difficile mantenersi concentrati per pronunciare incantesimi. Si nota un tipo di veleno superiore utilizzando rune al Veleno 3 e monosfera. La principale utilità di questo incantesimo risiede nella sua capacità di interrompere la concentrazione dei mostri incantatori, costringendoli a focalizzarsi esclusivamente sulla rimozione del veleno invece di lanciare altri incantesimi."
+    },
+    {
+      "nome": "Vigore",
+      "sfera": "Natura",
+      "memorizzazione": 3,
+      "reagenti": ["1 Rametto", "1 Mandragola"],
+      "studia": "Aumenta la forza fisica del bersaglio."
+    },
+    {
+      "nome": "Visione notturna",
+      "sfera": "Natura",
+      "memorizzazione": 4,
+      "reagenti": ["2 Rametto"],
+      "studia": "Il bersaglio può vedere al buio come se fosse giorno."
+    },
+    {
+      "nome": "Aura fiammeggiante",
+      "sfera": "Fuoco",
+      "memorizzazione": 5,
+      "reagenti": ["1 Pietra del fuoco", "2 Polvere sulfurea"],
+      "studia": "Crea un'aura di fuoco attorno al mago che danneggia chiunque gli stia a contatto. Aumenta anche lievemente la resistenza al fuoco."
+    },
+    {
+      "nome": "Bruciare il mana",
+      "sfera": "Fuoco",
+      "memorizzazione": 6,
+      "reagenti": ["1 Pietra del fuoco", "1 Polvere sulfurea"],
+      "studia": "Brucia le energie arcane della vittima, consumandone una parte del mana."
+    },
+    {
+      "nome": "Conflagrazione",
+      "sfera": "Fuoco",
+      "memorizzazione": 8,
+      "reagenti": ["1 Polvere sulfurea", "1 Pietra del fuoco"],
+      "studia": "Evoca una fiammata imponente che investe la vittima, infliggendo danni elevati."
+    },
+    {
+      "nome": "Creare il fuoco",
+      "sfera": "Fuoco",
+      "memorizzazione": 1,
+      "reagenti": ["1 Polvere sulfurea"],
+      "studia": "Accende un piccolo fuoco nel luogo scelto dall'incantatore. Può essere usato per cucinare o accamparsi."
+    },
+    {
+      "nome": "Dardo di fuoco",
+      "sfera": "Fuoco",
+      "memorizzazione": 2,
+      "reagenti": ["1 Polvere sulfurea"],
+      "studia": "Scaglia un dardo di fuoco che fa danni lievi."
+    },
+    {
+      "nome": "Evoca elementale del fuoco",
+      "sfera": "Fuoco",
+      "memorizzazione": 10,
+      "reagenti": ["5 Pietra del fuoco", "1 Occhio di drago"],
+      "studia": "Evoca un elementale di fuoco, capace di colpire corpo a corpo e scagliare incantesimi della sfera del Fuoco."
+    },
+    {
+      "nome": "Evoca efreeti",
+      "sfera": "Fuoco",
+      "memorizzazione": 12,
+      "reagenti": ["5 Pietra del fuoco", "2 Occhio di drago"],
+      "studia": "Evoca un Efreeti, capace di infliggere ingenti danni e lanciare incantesimi di medio-alto livello appartenenti alla sfera del Fuoco."
+    },
+    {
+      "nome": "Muro di fuoco",
+      "sfera": "Fuoco",
+      "memorizzazione": 6,
+      "reagenti": ["1 Polvere sulfurea", "1 Pietra del fuoco"],
+      "studia": "Crea un muro di fiamme. Chiunque lo attraversi subisce danni da fuoco."
+    },
+    {
+      "nome": "Pelle in fiamme",
+      "sfera": "Fuoco",
+      "memorizzazione": 6,
+      "reagenti": ["2 Polvere sulfurea"],
+      "studia": "Incendia la pelle del bersaglio, ustionandolo."
+    },
+    {
+      "nome": "Pioggia di meteore",
+      "sfera": "Fuoco",
+      "memorizzazione": 12,
+      "reagenti": ["1 Polvere sulfurea", "1 Pietra del fuoco", "3 Roccia meteorica"],
+      "studia": "Dopo una prolungata canalizzazione, il mago evoca una pioggia di meteore infuocate che precipitano dall’alto. All’impatto con il suolo, ciascuna meteora esplode, infliggendo danni a tutti i bersagli nell’area circostante. Chi si trova esattamente al centro della zona di impatto subisce l’intera potenza distruttiva dell’esplosione combinata."
+    },
+    {
+      "nome": "Pioggia infuocata",
+      "sfera": "Fuoco",
+      "memorizzazione": 6,
+      "reagenti": ["2 Polvere sulfurea", "1 Pietra del fuoco"],
+      "studia": "Evoca una pioggia di fiamme che danneggia tutte le creature presenti in una piccola area di impatto."
+    },
+    {
+      "nome": "Protezione dal fuoco",
+      "sfera": "Fuoco",
+      "memorizzazione": 2,
+      "reagenti": ["1 Polvere sulfurea", "1 Ginseng"],
+      "studia": "Aumenta la resistenza del bersaglio ai danni da fuoco, sia magici che non."
+    },
+    {
+      "nome": "Sfera di fuoco",
+      "sfera": "Fuoco",
+      "memorizzazione": 3,
+      "reagenti": ["1 Polvere sulfurea"],
+      "studia": "Evoca una sfera di fuoco che il mago può lanciare contro un bersaglio, infliggendo danni di entità moderata."
+    },
+    {
+      "nome": "Colonna glaciale",
+      "sfera": "Acqua",
+      "memorizzazione": 8,
+      "reagenti": ["1 Acqua fresca", "1 Mandragola"],
+      "studia": "Evoca una massiccia stalagmite di ghiaccio che emerge dal suolo, infliggendo ingenti danni da freddo al bersaglio."
+    },
+    {
+      "nome": "Dardo di freddo",
+      "sfera": "Acqua",
+      "memorizzazione": 2,
+      "reagenti": ["1 Acqua fresca"],
+      "studia": "Scaglia un dardo di ghiaccio contro il bersaglio, infliggendo lievi danni da freddo."
+    },
+    {
+      "nome": "Evoca elementale del ghiaccio",
+      "sfera": "Acqua",
+      "memorizzazione": 12,
+      "reagenti": ["10 Acqua fresca", "2 Perla nera", "1 Occhio di drago"],
+      "studia": "Evoca un Elementale del Ghiaccio, capace di combattere in mischia e lanciare potenti incantesimi delle Sfere dell’Acqua e dell’Entropia. Tra le sue abilità, dispone di un attacco ad area basato sul gelo, in grado di congelare i bersagli circostanti. Tale attacco infligge danni anche al mago evocatore e agli alleati troppo vicini."
+    },
+    {
+      "nome": "Evoca elementale dell'Acqua",
+      "sfera": "Acqua",
+      "memorizzazione": 10,
+      "reagenti": ["5 Mandragola", "5 Acqua fresca", "1 Occhio di drago"],
+      "studia": "Evoca un elementale dell'acqua, in grado di eseguire incantesimi della sfera dell'Acqua e la capacità di poter evocare a sua volta 3 elementali minori dell'acqua."
+    },
+    {
+      "nome": "Lancia di ghiaccio",
+      "sfera": "Acqua",
+      "memorizzazione": 3,
+      "reagenti": ["2 Acqua fresca"],
+      "studia": "Crea una lancia di ghiaccio da scagliare verso il bersaglio. Infligge danni da freddo moderati."
+    },
+    {
+      "nome": "Muro di freddo",
+      "sfera": "Acqua",
+      "memorizzazione": 6,
+      "reagenti": ["1 Acqua fresca", "1 Ragnatela"],
+      "studia": "Evoca un muro di ghiaccio. Chiunque lo attraversi subisce danni da freddo."
+    },
+    {
+      "nome": "Protezione dal freddo",
+      "sfera": "Acqua",
+      "memorizzazione": 2,
+      "reagenti": ["1 Ginseng", "1 Aglio"],
+      "studia": "Aumenta la resistenza del bersaglio ai danni da freddo, sia magici che non."
+    },
+    {
+      "nome": "Tempesta di ghiaccio",
+      "sfera": "Acqua",
+      "memorizzazione": 10,
+      "reagenti": ["3 Acqua fresca", "2 Mandragola"],
+      "studia": "Il mago fa piovere una tempesta di aculei glaciali, in grado di danneggiare tutte le creature nella zona bersaglio."
+    },
+    {
+      "nome": "Tocco di ghiaccio",
+      "sfera": "Acqua",
+      "memorizzazione": 3,
+      "reagenti": ["1 Mandragola", "2 Acqua fresca"],
+      "studia": "Congela il bersaglio al tatto, rallentandone i movimenti e infliggendogli un danno moderato da freddo. L’incantesimo ha un raggio massimo di 3 passi dal punto d’impatto. Se colpisce una persona, l’effetto è ridotto a un quarto (=00:05), impedendole di correre liberamente. Tuttavia, se viene utilizzato un catalizzatore di Freddo 3, l’effetto sulla persona è soltanto dimezzato (=00:10). Non può essere ripetuto su un bersaglio già congelato."
+    },
+    {
+      "nome": "Campo distorcente",
+      "sfera": "Energia",
+      "memorizzazione": 7,
+      "reagenti": ["1 Cristallo", "1 Ragnatela", "1 Mandragola"],
+      "studia": "Crea un campo di forze intorno a sé che allontana il mago dalla battaglia quando viene colpito."
+    },
+    {
+      "nome": "Cono di energia",
+      "sfera": "Energia",
+      "memorizzazione": 10,
+      "reagenti": ["3 Cristallo", "2 Ragnatela"],
+      "studia": "Carica un'area con energia elettrica concentrata davanti a sé, entrando in uno stato in cui può fulminare le creature che tentano di avvicinarsi. Infligge ingenti danni da energia. L’effetto si estende in un cono frontale, colpendo indiscriminatamente tutte le creature comprese tra il secondo e l’ottavo passo dal mago (fino al decimo passo se si utilizza Energia 3); i punti immediatamente davanti a lui restano esclusi. L’incantesimo consuma costantemente risorse mentali e può essere interrotto se il mago perde la concentrazione o si muove troppo rapidamente."
+    },
+    {
+      "nome": "Evoca elementale dell'energia",
+      "sfera": "Energia",
+      "memorizzazione": 10,
+      "reagenti": ["5 Cristallo", "1 Occhio di drago"],
+      "studia": "Evoca un elementale della sfera dell'energia, in grado di compiere incantesimi della sfera dell'Energia."
+    },
+    {
+      "nome": "Fulmine",
+      "sfera": "Energia",
+      "memorizzazione": 4,
+      "reagenti": ["1 Cristallo"],
+      "studia": "Evoca un fulmine che si abbatte istantaneamente sulla vittima, infliggendo danni moderati da energia."
+    },
+    {
+      "nome": "Fulmini a catena",
+      "sfera": "Energia",
+      "memorizzazione": 8,
+      "reagenti": ["2 Cristallo", "1 Ragnatela"],
+      "studia": "Scaglia un fulmine contro un bersaglio principale, che si dirama colpendo fino a due bersagli vicini con danni dimezzati. A ogni successiva suddivisione, il danno continua a ridursi della metà."
+    },
+    {
+      "nome": "Illuminare",
+      "sfera": "Energia",
+      "memorizzazione": 1,
+      "reagenti": ["1 Cristallo"],
+      "studia": "Dalla punta del bastone si espande una luce simile a quella di una torcia. Deve necessariamente essere un bastone gemmato per poter funzionare."
+    },
+    {
+      "nome": "Protezione dall'energia",
+      "sfera": "Energia",
+      "memorizzazione": 2,
+      "reagenti": ["1 Ginseng", "1 Cristallo"],
+      "studia": "Aumenta la resistenza del bersaglio ai danni da energia, sia magici che non."
+    },
+    {
+      "nome": "Scarica elettrica",
+      "sfera": "Energia",
+      "memorizzazione": 3,
+      "reagenti": ["1 Cristallo", "1 Ragnatela"],
+      "studia": "Le mani del bersaglio si caricano di energia, consentendogli di rilasciare scariche elettriche al contatto. Non funziona se il bersaglio usa un’arma (unica esclusione: tirapugni). L'incantesimo può essere applicato esclusivamente a creature viventi, non a evocazioni. Le scariche generate sono composte da pura energia e non hanno effetti benefici su creature che normalmente si nutrono delle energie magiche degli incantesimi."
+    },
+    {
+      "nome": "Sfera di energia",
+      "sfera": "Energia",
+      "memorizzazione": 6,
+      "reagenti": ["2 Cristallo"],
+      "studia": "Crea un potente globo di energia che si abbatte contro la vittima."
+    },
+    {
+      "nome": "Evoca elementale della terra",
+      "sfera": "Terra",
+      "memorizzazione": 10,
+      "reagenti": ["5 Roccia meteorica", "1 Occhio di drago"],
+      "studia": "Evoca un Elementale della Terra, dotato di elevata resistenza agli attacchi nemici e capace di infliggere colpi stordenti."
+    },
+    {
+      "nome": "Evoca famiglio della terra",
+      "sfera": "Terra",
+      "memorizzazione": 4,
+      "reagenti": ["1 Mandragola", "1 Roccia meteorica"],
+      "studia": "Evoca un famiglio elementale della Terra incaricato di recuperare e trasportare gli oggetti che il mago troverà lungo il suo cammino. La sua capienza è paragonabile a quella di una creatura equipaggiata con sacche in mythril. Tuttavia, al primo segnale di pericolo — sia che il mago entri in combattimento, sia che venga semplicemente preso di mira — il famiglio si blocca sul posto e spesso muore, lasciando a terra tutto il contenuto in una borsa. È importante ricordare che, a differenza degli elementali standard, questo famiglio non va disperso, ma liberato manualmente per evitare la perdita degli oggetti trasportati."
+    },
+    {
+      "nome": "Muro di Pietra",
+      "sfera": "Terra",
+      "memorizzazione": 3,
+      "reagenti": ["2 Manciata di terra"],
+      "studia": "Crea un muro di pietra lungo tre passi che fornisce riparo e impedisce la visuale. Oltre che dall'incantesimo di Dissoluzione arcana, può essere distrutto da una pozione esplosiva."
+    },
+    {
+      "nome": "Pelle di Pietra",
+      "sfera": "Terra",
+      "memorizzazione": 2,
+      "reagenti": ["1 Manciata di terra", "1 Ginseng"],
+      "studia": "Trasforma la pelle del mago in pietra, concedendogli resistenza agli attacchi fisici ma limitandone i movimenti."
+    },
+    {
+      "nome": "Terremoto",
+      "sfera": "Terra",
+      "memorizzazione": 12,
+      "reagenti": ["2 Manciata di terra", "2 Roccia meteorica"],
+      "studia": "Evoca un terremoto di grande violenza in grado di fare un ingente danno ad area."
+    },
+    {
+      "nome": "Barriera turbinante",
+      "sfera": "Aria",
+      "memorizzazione": 5,
+      "reagenti": ["1 Piuma", "1 Ginseng"],
+      "studia": "Crea intorno a sé una barriera di aria, che devia i proiettili lanciati verso di sé, rendendolo più difficile da colpire."
+    },
+    {
+      "nome": "Raffica di vento",
+      "sfera": "Aria",
+      "memorizzazione": 5,
+      "reagenti": ["2 Piuma"],
+      "studia": "Scaglia una raffica di vento sul bersaglio che lo sbilancia da eventuali cavalcature e lo disarma. Il disarcionamento lo mantiene paralizzato 3 secondi."
+    },
+    {
+      "nome": "Tornado",
+      "sfera": "Aria",
+      "memorizzazione": 7,
+      "reagenti": ["3 Piuma"],
+      "studia": "Crea un tornado incontrollabile che danneggia qualsiasi creatura sulla sua strada."
+    },
+    {
+      "nome": "Muro di vento",
+      "sfera": "Aria",
+      "memorizzazione": 7,
+      "reagenti": ["2 Muschio rosso", "1 Piuma"],
+      "studia": "Crea un muro di vento. Per poterlo attraversare bisogna sacrificare molte energie fisiche. [Circa ⅓ della stamina totale]"
+    },
+    {
+      "nome": "Banco di nebbia",
+      "sfera": "Aria",
+      "memorizzazione": 7,
+      "reagenti": ["1 Piuma", "1 Cristallo"],
+      "studia": "Offusca la percezione di una creatura, rendendole più difficile individuare i nemici. [Riduce il campo visivo del bersaglio a 10 passi attorno a sé)"
+    },
+    {
+      "nome": "Lame di vento",
+      "sfera": "Aria",
+      "memorizzazione": 7,
+      "reagenti": ["1 Piuma", "1 Cristallo"],
+      "studia": "Scaglia quattro dardi che infliggono lievi danni contro il bersaglio. Gli attacchi multipli hanno un'utilità intrinseca in diversi contesti: - Se si è vittima di un incantesimo di Giuramento del Sangue, verrà condiviso solo il danno inferto dal primo colpo. - Se un avversario è protetto da un incantesimo di Immagini Illusorie, è possibile disperdere più immagini con un solo incantesimo. - Se l'avversario è un incantatore, i colpi multipli possono essere sfruttati per distrarlo mentre tenta di pronunciare incantesimi. Sembra beneficiare particolarmente dell'effetto di bastoni incantati che potenziano la Sfera Arcana o della focalizzazione su un'unica sfera da parte del mago, in quanto oltre all'intensità delle singole lame aumenta anche il loro numero."
+    },
+    {
+      "nome": "Evoca elementale dell'aria",
+      "sfera": "Aria",
+      "memorizzazione": 10,
+      "reagenti": ["15 Piuma", "1 Occhio di drago"],
+      "studia": "Evoca un elementale d'aria, in grado di compiere incantesimi della sfera dell'Aria e dell'Energia."
+    },
+    {
+      "nome": "Evoca djinn",
+      "sfera": "Aria",
+      "memorizzazione": 12,
+      "reagenti": ["10 Piuma", "2 Occhio di drago"],
+      "studia": "Evoca il Djinn, una creatura in grado di curare e benedire il mago. Inoltre, può creare immagini illusorie di se stesso e scagliare, sempre dalla distanza, incantesimi della sfera dell'Energia e dell'Acqua. Essendo un'evocazione che fa uso di soli incantesimi, risulterà piuttosto lenta ad attaccare con un nuovo incantesimo, ma è un validissimo supporto in battaglie con più alleati."
+    }  
+    
+
+
+]
